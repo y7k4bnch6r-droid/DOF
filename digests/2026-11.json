@@ -1,0 +1,1243 @@
+{
+  "generado": "2026-12-02T12:53:47+00:00",
+  "periodo": {
+    "inicio": "2026-11-01",
+    "fin": "2026-11-30"
+  },
+  "terminos": [
+    {
+      "id": "personas_mayores",
+      "label": "Personas mayores",
+      "patterns": [
+        "personas mayores",
+        "persona mayor",
+        "personas adultas mayores",
+        "persona adulta mayor",
+        "adultos mayores",
+        "adulto mayor",
+        "adultas mayores",
+        "adulta mayor"
+      ]
+    },
+    {
+      "id": "vejez",
+      "label": "Vejez",
+      "patterns": [
+        "vejez",
+        "vejeces"
+      ]
+    },
+    {
+      "id": "envejecimiento",
+      "label": "Envejecimiento",
+      "patterns": [
+        "envejec*"
+      ]
+    }
+  ],
+  "resumen": {
+    "por_fuente": {
+      "dof": {
+        "label": "Diario Oficial de la Federación",
+        "hallazgos": 18,
+        "nuevos": 18,
+        "revisados": 344
+      },
+      "gaceta": {
+        "label": "Gaceta Parlamentaria (Cámara de Diputados)",
+        "hallazgos": 19,
+        "nuevos": 19,
+        "revisados": 479
+      }
+    },
+    "por_termino": {
+      "personas_mayores": {
+        "dof": 17,
+        "total": 34,
+        "gaceta": 17
+      },
+      "envejecimiento": {
+        "dof": 4,
+        "total": 4
+      },
+      "vejez": {
+        "dof": 3,
+        "total": 5,
+        "gaceta": 2
+      }
+    },
+    "etiquetas_termino": {
+      "personas_mayores": "Personas mayores",
+      "envejecimiento": "Envejecimiento",
+      "vejez": "Vejez"
+    },
+    "destacados": [
+      "dof:5803763",
+      "dof:5802728",
+      "dof:5802765",
+      "dof:5802944",
+      "gaceta:Gaceta/66/2026/nov/20261105.html#Acuerdo1"
+    ],
+    "total": 37,
+    "nuevos": 37,
+    "revisados": 823
+  },
+  "documentos": [
+    {
+      "uid": "dof:5802728",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5802728",
+      "title": "Segundo Convenio Modificatorio al Convenio Específico de Coordinación en materia de transferencia de insumos y ministración de recursos presupuestarios federales para realizar acciones en materia de salud pública en las entidades federativas, que celebran la Secretaría de Salud y el Estado de Baja California.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5802728&fecha=02/11/2026",
+      "published": "2026-11-02",
+      "section": "Edición matutina",
+      "organism": null,
+      "score": 14,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 2,
+          "snippets": [
+            "…esultado Porcentaje de tamizajes de Actividades Instrumentales de la Vida Diaria (AIVD) y de Actividades Básicas de la Vida Diaria (ABVD) a Personas Mayores. Mide el porcentaje de personas mayores con tamizaje de Actividades Instrumentales de la Vida Diaria (AIVD) y de Actividades Básicas de la V…",
+            "…vidades Instrumentales de la Vida Diaria (AIVD) y de Actividades Básicas de la Vida Diaria (ABVD) a Personas Mayores. Mide el porcentaje de personas mayores con tamizaje de Actividades Instrumentales de la Vida Diaria (AIVD) y de Actividades Básicas de la Vida Diaria (ABVD) por entidad federativa…"
+          ]
+        },
+        {
+          "term_id": "envejecimiento",
+          "term_label": "Envejecimiento",
+          "in_title": false,
+          "in_body": true,
+          "count": 12,
+          "snippets": [
+            "…4,564.00 0.00 84,564.00 7 Enfermedades Cardiometabólicas P028 6,363,392.00 0.00 6,363,392.00 8 Programa de Acción Específico en Atención al Envejecimiento P028 1,457,712.00 0.00 1,457,712.00 9 Prevención, Detección y Control de las Enfermedades Bucales P028 247,608.00 0.00 247,608.00 10 Prevenc…",
+            "…cas 84,564.00 0.00 84,564.00 7 Enfermedades Cardiometabólicas 6,363,392.00 0.00 6,363,392.00 8 Programa de Acción Específico en Atención al Envejecimiento 1,457,712.00 0.00 1,457,712.00 9 Prevención, Detección y Control de las Enfermedades Bucales 247,608.00 0.00 247,608.00 10 Prevención y Cont…",
+            "…nfermedades Cardiometabólicas 6,363,392.00 Total Enfermedades Cardiometabólicas 6,363,392.00 8 Programa de Acción Específico en Atención al Envejecimiento 8 Programa de Acción Específico en Atención al Envejecimiento P028 Abril 1,457,712.00 Total Programa de Acción Específico en Atención al Env…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5802765",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5802765",
+      "title": "Segundo Convenio Modificatorio al Convenio Específico de Coordinación en materia de transferencia de insumos y ministración de recursos presupuestarios federales para realizar acciones en materia de salud pública en las entidades federativas, que celebran la Secretaría de Salud y el Estado de Puebla.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5802765&fecha=03/11/2026",
+      "published": "2026-11-03",
+      "section": "Edición matutina",
+      "organism": "PODER EJECUTIVO",
+      "score": 14,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 2,
+          "snippets": [
+            "…esultado Porcentaje de tamizajes de Actividades Instrumentales de la Vida Diaria (AIVD) y de Actividades Básicas de la Vida Diaria (ABVD) a Personas Mayores. Mide el porcentaje de personas mayores con tamizaje de Actividades Instrumentales de la Vida Diaria (AIVD) y de Actividades Básicas de la V…",
+            "…vidades Instrumentales de la Vida Diaria (AIVD) y de Actividades Básicas de la Vida Diaria (ABVD) a Personas Mayores. Mide el porcentaje de personas mayores con tamizaje de Actividades Instrumentales de la Vida Diaria (AIVD) y de Actividades Básicas de la Vida Diaria (ABVD) por entidad federativa…"
+          ]
+        },
+        {
+          "term_id": "envejecimiento",
+          "term_label": "Envejecimiento",
+          "in_title": false,
+          "in_body": true,
+          "count": 12,
+          "snippets": [
+            "…2,061.87 0.00 62,061.87 7 Enfermedades Cardiometabólicas P028 9,986,268.00 0.00 9,986,268.00 8 Programa de Acción Específico en Atención al Envejecimiento P028 2,530,975.00 0.00 2,530,975.00 9 Prevención, Detección y Control de las Enfermedades Bucales P028 227,781.00 0.00 227,781.00 10 Prevenc…",
+            "…cas 62,061.87 0.00 62,061.87 7 Enfermedades Cardiometabólicas 9,986,268.00 0.00 9,986,268.00 8 Programa de Acción Específico en Atención al Envejecimiento 2,530,975.00 0.00 2,530,975.00 9 Prevención, Detección y Control de las Enfermedades Bucales 227,781.00 0.00 227,781.00 10 Prevención y Cont…",
+            "…nfermedades Cardiometabólicas 9,986,268.00 Total Enfermedades Cardiometabólicas 9,986,268.00 8 Programa de Acción Específico en Atención al Envejecimiento 8 Programa de Acción Específico en Atención al Envejecimiento P028 Abril 2,530,975.00 Total Programa de Acción Específico en Atención al Env…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5802771",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5802771",
+      "title": "Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 124/2025, así como los Votos Particulares de las señoras Ministras Sara Irene Herrerías Guerra y Lenia Batres Guadarrama, y Concurrente y Particular del señor Ministro Arístides Rodrigo Guerrero.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5802771&fecha=03/11/2026",
+      "published": "2026-11-03",
+      "section": "Edición matutina",
+      "organism": "PODER JUDICIAL",
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…blos y comunidades indígenas y afromexicanas como prioridad, para acceder a los beneficios de estas: las pensiones para el bienestar de las personas adultas mayores y personas con discapacidad, Jóvenes Construyendo el Futuro y Jóvenes Escribiendo el Futuro, y beneficiarias del Programa Nacional de Recons…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5802778",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5802778",
+      "title": "Oficio Circular C/002/2026 en materia de cumplimiento al punto recomendatorio quinto de la Recomendación 98VG/2023 de la Comisión Nacional de los Derechos Humanos por el que se instruye a las personas titulares de las unidades administrativas de la Fiscalía General de la República, así como del Instituto Nacional de Ciencias Penales.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5802778&fecha=03/11/2026",
+      "published": "2026-11-03",
+      "section": "Edición matutina",
+      "organism": "ORGANISMOS AUTONOMOS",
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…ones extrajudiciales, persecución política y otras formas de violencia ejercidas en contra de niñas, niños, adolescentes, jóvenes, mujeres, personas mayores, comunidades, organizaciones, partidos políticos y estudiantes; Que, aunado a ello, la ausencia de una investigación eficaz, el archivo de e…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5802779",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5802779",
+      "title": "Oficio Circular C/003/2026 en materia de cumplimiento al punto recomendatorio quinto de la Recomendación 98VG/2023 de la Comisión Nacional de los Derechos Humanos por el que se instruye a las personas titulares de las unidades administrativas de la Fiscalía General de la República, así como del Instituto Nacional de Ciencias Penales.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5802779&fecha=03/11/2026",
+      "published": "2026-11-03",
+      "section": "Edición matutina",
+      "organism": "ORGANISMOS AUTONOMOS",
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…ones extrajudiciales, persecución política y otras formas de violencia ejercidas en contra de niñas, niños, adolescentes, jóvenes, mujeres, personas mayores, comunidades, organizaciones, partidos políticos y estudiantes; Que, aunado a ello, la ausencia de una investigación eficaz, el archivo de e…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261103.html#Prevencion1",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261103.html#Prevencion1",
+      "title": "De la Mesa Directiva",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261103.html#Prevencion1",
+      "published": "2026-11-03",
+      "section": "Prevenciones",
+      "organism": null,
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…orman diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos (en materia de educación de las personas adultas y personas adultas mayores). Presentada por la diputada Graciela Domínguez Nava, Morena. Comisión de Puntos Constitucionales. Expediente 5680. Segunda sección. 6. Inic…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7159",
+        "ancla": "Prevencion1"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5802944",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5802944",
+      "title": "Segundo Convenio Modificatorio al Convenio Específico de Coordinación en materia de transferencia de insumos y ministración de recursos presupuestarios federales para realizar acciones en materia de salud pública en las entidades federativas, que celebran la Secretaría de Salud y el Estado de Veracruz de Ignacio de la Llave.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5802944&fecha=04/11/2026",
+      "published": "2026-11-04",
+      "section": "Edición matutina",
+      "organism": "PODER EJECUTIVO",
+      "score": 14,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 2,
+          "snippets": [
+            "…esultado Porcentaje de tamizajes de Actividades Instrumentales de la Vida Diaria (AIVD) y de Actividades Básicas de la Vida Diaria (ABVD) a Personas Mayores. Mide el porcentaje de personas mayores con tamizaje de Actividades Instrumentales de la Vida Diaria (AIVD) y de Actividades Básicas de la V…",
+            "…vidades Instrumentales de la Vida Diaria (AIVD) y de Actividades Básicas de la Vida Diaria (ABVD) a Personas Mayores. Mide el porcentaje de personas mayores con tamizaje de Actividades Instrumentales de la Vida Diaria (AIVD) y de Actividades Básicas de la Vida Diaria (ABVD) por entidad federativa…"
+          ]
+        },
+        {
+          "term_id": "envejecimiento",
+          "term_label": "Envejecimiento",
+          "in_title": false,
+          "in_body": true,
+          "count": 12,
+          "snippets": [
+            "…7,916.40 0.00 87,916.40 7 Enfermedades Cardiometabólicas P028 4,060,752.00 0.00 4,060,752.00 8 Programa de Acción Específico en Atención al Envejecimiento P028 2,729,072.50 0.00 2,729,072.50 9 Prevención, Detección y Control de las Enfermedades Bucales P028 227,781.00 0.00 227,781.00 10 Prevenc…",
+            "…cas 87,916.40 0.00 87,916.40 7 Enfermedades Cardiometabólicas 4,060,752.00 0.00 4,060,752.00 8 Programa de Acción Específico en Atención al Envejecimiento 2,729,072.50 0.00 2,729,072.50 9 Prevención, Detección y Control de las Enfermedades Bucales 227,781.00 0.00 227,781.00 10 Prevención y Cont…",
+            "…nfermedades Cardiometabólicas 4,060,752.00 Total Enfermedades Cardiometabólicas 4,060,752.00 8 Programa de Acción Específico en Atención al Envejecimiento 8 Programa de Acción Específico en Atención al Envejecimiento P028 Abril 2,729,072.50 Total Programa de Acción Específico en Atención al Env…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5802951",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5802951",
+      "title": "Sentencia dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 27/2026.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5802951&fecha=04/11/2026",
+      "published": "2026-11-04",
+      "section": "Edición matutina",
+      "organism": "PODER JUDICIAL",
+      "score": 4,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 2,
+          "snippets": [
+            "…ue se otorga un estímulo fiscal por el 100% de los derechos por los servicios que presta el Registro Civil, por el registro de nacimiento a personas mayores de dieciocho años que no se encuentren registradas. (36) 45. Con ese precepto tampoco se salva el vicio de inconstitucionalidad del que adol…",
+            "…tímulo fiscal por el 100% (cien por ciento) de los derechos por los servicios que presta el Registro Civil, por el registro de nacimiento a personas mayores de 18 años que no se encuentren registradas. 37 Artículo 41. El registro de nacimiento deberá efectuarse dentro de los sesenta días de ocurr…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261105.html#Acuerdo1",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261105.html#Acuerdo1",
+      "title": "De la junta directiva de la Comisión de Atención a Grupos Vulnerables, por el que autoriza la ampliación de plazo para dictaminar asuntos turnados",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261105.html#Acuerdo1",
+      "published": "2026-11-05",
+      "section": "Acuerdos",
+      "organism": null,
+      "score": 10,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 8,
+          "snippets": [
+            "…proyecto de decreto por el que se reforman las fracciones V del artículo 5o. y I, III y IV del artículo 19 de la Ley de los Derechos de las Personas Adultas Mayores. Diputada María Rosete, del Grupo Parlamentario de Morena. Turnada a la Comisión de Atención a Grupos Vulnerables el 27 de agosto de 2026, c…",
+            "…forman las fracciones I del artículo 6, XXXVIII y XXX del artículo 28 y se adiciona la XXXI al artículo 28 de la Ley de los Derechos de las Personas Adultas Mayores. Diputada Ofelia Socorro Jasso Nieto, del Grupo Parlamentario del Partido Revolucionario Institucional. Turnada a la Comisión de Atención a G…",
+            "…olio 1591. 3. Iniciativa con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley de los Derechos de las Personas Adultas Mayores. Diputada Ivonne Aracelly Ortega Pacheco, del Grupo Parlamentario de Movimiento Ciudadano. Turnada a la Comisión de Atención a Grupos Vulner…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7161",
+        "ancla": "Acuerdo1"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261105.html#Acuerdo2",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261105.html#Acuerdo2",
+      "title": "De la junta directiva de la Comisión de Bienestar, por el que se determinan los asuntos que se considera conveniente prorrogar en términos del artículo 183 del Reglamento de Cámara de Diputados",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261105.html#Acuerdo2",
+      "published": "2026-11-05",
+      "section": "Acuerdos",
+      "organism": null,
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…ecto de decreto por el que se adiciona el artículo 3o. de la Ley General de Desarrollo Social (en materia de atención a los derechos de las personas adultas mayores), presentada por la Diputada Ana Isabel González González, del Grupo Parlamentario del PRI. Turno: A la Comisión de Bienestar. Publicada en G…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7161",
+        "ancla": "Acuerdo2"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261105.html#Acuerdo10",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261105.html#Acuerdo10",
+      "title": "De la junta directiva de la Comisión de Salud, por el que determina los asuntos que se considera conveniente prorrogar en términos del artículo 183 del Reglamento de Cámara de Diputados",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261105.html#Acuerdo10",
+      "published": "2026-11-05",
+      "section": "Acuerdos",
+      "organism": null,
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…. 43. Proyecto de decreto por el que se reforman y adicionan diversas disposiciones de las Leyes General de Salud, y de los Derechos de las Personas Adultas Mayores (en materia de atención geriátrica integral, prevención de la dependencia y continuidad de los servicios de salud). Suscrita por la diputada…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7161",
+        "ancla": "Acuerdo10"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5803159",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5803159",
+      "title": "Anexos 1, 2, 7, 11, 14, 15 y 29 de la Cuarta Resolución de Modificaciones a la Resolución Miscelánea Fiscal para 2026, publicada el 30 de octubre de 2026.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5803159&fecha=06/11/2026",
+      "published": "2026-11-06",
+      "section": "Edición matutina",
+      "organism": "PODER EJECUTIVO",
+      "score": 4,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 2,
+          "snippets": [
+            "…80112A Fundación Amor y Asistencia Consciente A.C. FLA250815UM5 Fundación Labi A.C. FAI1709117L2 Fundación para la Atención e Inclusión del Adulto Mayor A.C. GER220421963 Gereom A.C. HCT081015FA9 Hogares Calasanz de Tijuana (HOCATI) A.C. JSM240517CM0 Juntos Somos Mas 2013 A.C. MUC150818IK7 Mu…",
+            "…ducativa FID060208EH9 Fundación Integral para el Desarrollo Social I.A.P. Educativa FAI1709117L2 Fundación para la Atención e Inclusión del Adulto Mayor A.C. Asistencial HCT081015FA9 Hogares Calasanz de Tijuana (HOCATI) A.C. Asistencial IHI220411KU1 Icoos Hicoiit A.C. Cultural JSM240517CM0 Ju…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261106.html#Acuerdo4",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261106.html#Acuerdo4",
+      "title": "De la junta directiva de la Comisión de Hacienda y Crédito Público, por el que se informa a la Mesa Directiva la decisión de prorrogar el plazo de dictaminación de las iniciativas turnadas",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261106.html#Acuerdo4",
+      "published": "2026-11-06",
+      "section": "Acuerdos",
+      "organism": null,
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…l Valor Agregado, y de la Ley del Impuesto sobre la Renta, (en materia de gastos médicos mayores, transparencia, portabilidad, protección a adultos mayores y regulación hospitalaria.) Suscrita por los diputados Freyda Marybel Villegas Canché, Eduardo Castillo López y Carlos Ventura Palacios Rodr…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7162",
+        "ancla": "Acuerdo4"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261110.html#Acuerdo2",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261110.html#Acuerdo2",
+      "title": "De la junta directiva de la Comisión de Justicia, para informar a la Mesa Directiva de la Cámara de Diputados sobre la decisión de prorrogar el plazo de resolución de las iniciativas turnadas",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261110.html#Acuerdo2",
+      "published": "2026-11-10",
+      "section": "Acuerdos",
+      "organism": null,
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…to de decreto, por el que se reforma los artículos 335 y 340 y adiciona un artículo 335 Bis al Código Penal Federal, en materia abandono de personas adultas mayores, y personas con discapacidad. Expediente 9622. 4. Con proyecto de decreto, por el que se reforma y adiciona diversas disposiciones del Códig…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7164",
+        "ancla": "Acuerdo2"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261110.html#Acuerdo3",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261110.html#Acuerdo3",
+      "title": "De la junta directiva de la Comisión de Régimen, Reglamentos y Prácticas Parlamentarias, por el que se establecen los asuntos turnados a la comisión, cuyo plazo de dictaminación se considera conveniente prorrogar",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261110.html#Acuerdo3",
+      "published": "2026-11-10",
+      "section": "Acuerdos",
+      "organism": null,
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…el artículo 39 de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos (para crear la Comisión Ordinaria de Atención a los Adultos Mayores). Diputadas y diputados integrantes del Grupo Parlamentario PRI. Expediente 9194 3. De decreto por el que se adiciona el artículo 109 del Re…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7164",
+        "ancla": "Acuerdo3"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261110.html#Informe2",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261110.html#Informe2",
+      "title": "Del diputado Roberto Armando Albores Gleason, concerniente a la reunión de la Unión Interparlamentaria celebrada en el marco de la octogésima primera Asamblea General de las Naciones Unidas, llevada a cabo el miércoles 23 de septiembre de 2026, en la Ciudad de Nueva York, Estados Unidos de América",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261110.html#Informe2",
+      "published": "2026-11-10",
+      "section": "Informes",
+      "organism": null,
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…r los cuidados como un pilar fundamental de la protección social, ordenando la creación de centros públicos de cuidado infantil, atención a personas adultas mayores y personas con discapacidad. 3. Reforma a la Ley Federal del Trabajo: modificación a los artículos 132 y 170 para ampliar progresivamente la…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7164",
+        "ancla": "Informe2"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5803763",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5803763",
+      "title": "Programa Institucional del Instituto Nacional de las Personas Adultas Mayores 2026-2030.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5803763&fecha=13/11/2026",
+      "published": "2026-11-13",
+      "section": "Edición matutina",
+      "organism": "PODER EJECUTIVO",
+      "score": 36,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": true,
+          "in_body": true,
+          "count": 164,
+          "snippets": [
+            "PROGRAMA Institucional del Instituto Nacional de las Personas Adultas Mayores 2026-2030 PROGRAMA Institucional del Instituto Nacional de las Personas Adultas Mayores 2026-2030. Al margen un sello con el Escudo Nacional…",
+            "…ROGRAMA Institucional del Instituto Nacional de las Personas Adultas Mayores 2026-2030 PROGRAMA Institucional del Instituto Nacional de las Personas Adultas Mayores 2026-2030. Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Bienestar.- Secretaría de Bienestar.- Instituto N…",
+            "…argen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Bienestar.- Secretaría de Bienestar.- Instituto Nacional de las Personas Adultas Mayores. PROGRAMA INSTITUCIONAL DEL INSTITUTO NACIONAL DE LAS PERSONAS ADULTAS MAYORES 2026-2030 Secretaría de Bienestar Programa Institucional Deri…"
+          ]
+        },
+        {
+          "term_id": "vejez",
+          "term_label": "Vejez",
+          "in_title": false,
+          "in_body": true,
+          "count": 35,
+          "snippets": [
+            "…Como se observa en el cuadro 1 la mayor esperanza de vida se encuentra en las mujeres, por lo que se puede hablar de una feminización de la vejez, mientras que el número de hombres se reduce a medida que la edad avanza. No obstante, que las mujeres vivan más, no necesariamente signific…",
+            "…a se centre en atender las necesidades específicas de este grupo, para evitar que pudieran presentarse condiciones poco favorables para una vejez libre de dependencia económica, debido a las desigualdades acumuladas ocasionadas por los roles de género, y las consecuencias estereotípica…",
+            "…a Encuesta Nacional sobre Discriminación (ENADIS) otorga un panorama de la percepción de las personas mayores y del público en general a la vejez, y de la garantía de sus derechos humanos. Cuadro 2. Percepción de las personas respecto a la vejez según ENADIS 2017 2022 Porcentaje de per…"
+          ]
+        },
+        {
+          "term_id": "envejecimiento",
+          "term_label": "Envejecimiento",
+          "in_title": false,
+          "in_body": true,
+          "count": 38,
+          "snippets": [
+            "…be promover, respetar, proteger y garantizar los derechos de este grupo etario. En este contexto, es un hecho que la población mundial está envejeciendo, pues todos los países están experimentando un incremento en el número y proporción de personas adultas mayores respecto al total de su pobl…",
+            "…e salud, seguridad social, calidad/espacios de la vivienda, servicios básicos y alimentación. Las personas adultas mayores en su proceso de envejecimiento han adquirido una serie de experiencias y saberes que les permiten no solo sobrevivir, sino contribuir de manera importante al bienestar de n…",
+            "…el lugar donde se reside; además, de las propias limitantes que se presentan con la edad. Según datos de la Encuesta Nacional sobre Salud y Envejecimiento en México, 2021, (ENASEM), las enfermedades más comunes entre la población de 60 años o más durante ese año fueron: hipertensión arterial, d…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5803759",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5803759",
+      "title": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Derechos.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5803759&fecha=13/11/2026",
+      "published": "2026-11-13",
+      "section": "Edición matutina",
+      "organism": "PODER EJECUTIVO",
+      "score": 10,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 4,
+          "snippets": [
+            "…que se refieren las fracciones I, I Bis, I Ter, I Quáter y II de este artículo, los menores de 13 años, las personas con discapacidad, las personas adultas mayores que cuenten con 60 años o más de edad, los pensionados y los jubilados, los estudiantes y profesores con credencial vigente, así como las pe…",
+            "…Moral Reforma (con museo) y Museo de los Altos de Chiapas. Categoría IV: ... ... No pagarán el derecho a que se refiere este artículo, las personas adultas mayores que cuenten con 60 años o más de edad, menores de 13 años, jubiladas, pensionadas, con discapacidad, docentes y estudiantes en activo, así c…",
+            "…nas arqueológicas los domingos. ... ... ... ... Artículo 288-A-1. ... ... ... ... No pagarán el derecho a que se refiere este artículo, las personas adultas mayores que cuenten con 60 años o más de edad, menores de 13 años, jubiladas, pensionadas, personas con discapacidad, profesores y estudiantes en ac…"
+          ]
+        },
+        {
+          "term_id": "vejez",
+          "term_label": "Vejez",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…rsión Especializadas de Fondos para el Retiro que inviertan las cuotas y aportaciones de los seguros de retiro, cesantía en edad avanzada y vejez establecidos en la Ley del Seguro Social y en la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, deberán…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5803757",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5803757",
+      "title": "Decreto por el que se expide la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2027.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5803757&fecha=13/11/2026",
+      "published": "2026-11-13",
+      "section": "Edición matutina",
+      "organism": "PODER EJECUTIVO",
+      "score": 8,
+      "matches": [
+        {
+          "term_id": "vejez",
+          "term_label": "Vejez",
+          "in_title": false,
+          "in_body": true,
+          "count": 4,
+          "snippets": [
+            "…aportaciones al Sistema de Ahorro para el Retiro, al Instituto del Fondo Nacional de la Vivienda para los Trabajadores, y jubilaciones por vejez; XVII. Erogaciones efectuadas por cuotas al Instituto Mexicano del Seguro Social; XVIII. Gastos administrativos; XIX. Gastos operativos, y X…",
+            "…obrero patronales, capitales constitutivos y sus accesorios, con excepción de las cuotas del seguro de retiro, cesantía en edad avanzada y vejez, por parte de entidades federativas, municipios y organismos descentralizados que estén excluidas o no comprendidas en leyes o decretos como…",
+            "…la entidad federativa funja como obligado o deudor solidario, con excepción de las cuotas del seguro de retiro, cesantía en edad avanzada y vejez del Instituto Mexicano del Seguro Social. Décimo Noveno.- Derivado de la entrada en vigor del Decreto por el que se reforman el párrafo quin…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5803867",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5803867",
+      "title": "Convenio de Coordinación para la operación del Programa de Apoyo al Empleo que, en el marco del Servicio Nacional de Empleo, celebran la Secretaría del Trabajo y Previsión Social y el Estado de Zacatecas.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5803867&fecha=17/11/2026",
+      "published": "2026-11-17",
+      "section": "Edición matutina",
+      "organism": null,
+      "score": 6,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 3,
+          "snippets": [
+            "…z y datos; equipos de cómputo para el personal, y equipos para identificación de habilidades y capacidades de personas con discapacidad y/o personas adultas mayores. 6. Impulsar la capacitación y/o profesionalización del personal adscrito a la OSNE que participe en la ejecución del PAE, para mejorar sus c…",
+            "…lidad, necesarias para la atención de las Personas Buscadoras de Empleo y las Instancias Empleadoras, incluidas personas con discapacidad y adultas mayores; en esos espacios se desarrollarán de manera eficiente las actividades de intermediación laboral y movilidad laboral descritas en las Reglas…",
+            "…Reglas. P) Planear, organizar y dar seguimiento a la operación de evaluación de habilidades y capacidades de personas con discapacidad y/o adultas mayores, y en su caso, la vinculación laboral de éstas, así como vigilar e informar periódicamente los resultados de su funcionamiento. Q) Impulsar e…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5804312",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5804312",
+      "title": "Convenio de Coordinación que celebran la Secretaría de Gobernación y el Sistema para el Desarrollo Integral de la Familia del Estado de Nuevo León, para promover la adopción, el uso y la certificación de la Clave Única de Registro de Población (CURP), entre los usuarios del DIF Nuevo León.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5804312&fecha=19/11/2026",
+      "published": "2026-11-19",
+      "section": "Edición matutina",
+      "organism": "PODER EJECUTIVO",
+      "score": 10,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 7,
+          "snippets": [
+            "…tos adecuados, para las personas usuarias de establecimientos públicos de asistencia social que prestan servicios de atención residencial a personas adultas mayores, personas con discapacidad, niñas, niños y adolescentes; así como otros grupos de atención prioritaria; así como en establecimientos público…",
+            "…e la asistencia pública y privada a través de los mecanismos necesarios para atender la demanda de estos. XX. La Ley de los Derechos de las Personas Adultas Mayores, en el artículo 5, fracción VI, inciso a, garantiza a las personas adultas mayores el derecho de la asistencia social, es decir, ser sujetos…",
+            "…r la demanda de estos. XX. La Ley de los Derechos de las Personas Adultas Mayores, en el artículo 5, fracción VI, inciso a, garantiza a las personas adultas mayores el derecho de la asistencia social, es decir, ser sujetos de programas de asistencia social en caso de desempleo, discapacidad o pérdida de s…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5804329",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5804329",
+      "title": "Acuerdo del Consejo General del Instituto Nacional Electoral, por el que se aprueban los Lineamientos para la conformación de la Lista Nominal de Electores con Voto Anticipado para el Proceso Electoral Concurrente 2026-2027, y en las Elecciones Extraordinarias que de éste deriven.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5804329&fecha=19/11/2026",
+      "published": "2026-11-19",
+      "section": "Edición matutina",
+      "organism": "ORGANISMOS AUTONOMOS",
+      "score": 6,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 3,
+          "snippets": [
+            "…de la Credencial para Votar \" y ordenó emitir una nueva determinación en la que analice la situación de los distintos rangos de edad de las personas adultas mayores, conforme a los principios de igualdad, accesibilidad y progresividad, preservando la flexibilización documental ya reconocida a las persona…",
+            "…ayores, conforme a los principios de igualdad, accesibilidad y progresividad, preservando la flexibilización documental ya reconocida a las personas mayores de 75 años o más. CONSIDERANDOS PRIMERO. Competencia. 1. Este CG es competente para aprobar los Lineamientos, conforme a lo previsto en los a…",
+            "…idad de analizar, conforme a los principios de igualdad, accesibilidad y progresividad, la situación de los distintos rangos de edad de las personas adultas mayores, respecto del mecanismo de flexibilización documental previsto en el procedimiento especial del artículo 141 de la LGIPE. Para efectos de da…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261119.html#ProyectodeActa2",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261119.html#ProyectodeActa2",
+      "title": "De la sesión vespertina en modalidad semipresencial de la Cámara de Diputados del Congreso de la Unión celebrada el miércoles 18 de noviembre de 2026, correspondiente al primer periodo de sesiones ordinarias del tercer año de ejercicio de la LXVI Legislatura",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261119.html#ProyectodeActa2",
+      "published": "2026-11-19",
+      "section": "Proyecto de Acta",
+      "organism": null,
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…ículos cuarenta y dos Bis, y cuarenta y tres de la Ley de Aviación Civil, con el propósito de procurar para las personas con discapacidad y adultos mayores descuentos de hasta el cincuenta por ciento en el costo de las tarifas de transporte aéreo de pasajeros. Se turna a la Comisión de Comunicac…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7170",
+        "ancla": "ProyectodeActa2"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5804497",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5804497",
+      "title": "Decreto por el que se expide el Reglamento de la Ley Federal de Armas de Fuego y Explosivos.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5804497&fecha=20/11/2026",
+      "published": "2026-11-20",
+      "section": "Edición matutina",
+      "organism": "PODER EJECUTIVO",
+      "score": 6,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 3,
+          "snippets": [
+            "…la Cartilla del Servicio Militar Nacional con hoja de liberación para las personas obligadas a cumplir con dicho servicio militar; para las personas mayores de 40 años que no cuenten con dicho documento, deberán presentar el oficio de exención que otorga la persona titular de la unidad administra…",
+            "…la Cartilla del Servicio Militar Nacional con hoja de liberación para las personas obligadas a cumplir con dicho servicio militar; para las personas mayores de 40 años que no cuenten con dicho documento, deberán presentar el oficio de exención que otorga la persona titular de la unidad administra…",
+            "…X. Cartilla del Servicio Militar Nacional con hoja de liberación para las personas obligadas a cumplir con dicho servicio militar; para las personas mayores de 40 años que no cuenten con dicho documento, deberán presentar el oficio de exención que otorga la persona titular de la unidad administra…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261120.html#Convocatoria21",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261120.html#Convocatoria21",
+      "title": "De la Comisión de Atención a Grupos Vulnerables, a la decimonovena reunión ordinaria, que tendrá lugar el miércoles 25 de noviembre, a las 10:00 horas",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261120.html#Convocatoria21",
+      "published": "2026-11-20",
+      "section": "Convocatorias",
+      "organism": null,
+      "score": 4,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 2,
+          "snippets": [
+            "…de decreto por el que se reforman las fracciones XXI y XXII y se adiciona la fracción XXIII al artículo 10 de la Ley de los Derechos de las Personas Adultas Mayores, en materia de inclusión digital. 6. Lectura, discusión y, en su caso, aprobación del dictamen, en sentido positivo con modificaciones, a la…",
+            "…men, en sentido positivo con modificaciones, a la iniciativa que reforma y adiciona diversas disposiciones de la Ley de los Derechos de las Personas Adultas Mayores, en materia de descuentos y precios preferenciales. 7. Conocimiento de los asuntos turnados a la Comisión de Atención a Grupos Vulnerables. 8…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7171",
+        "ancla": "Convocatoria21"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261120.html#Prevencion1",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261120.html#Prevencion1",
+      "title": "De la Mesa Directiva",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261120.html#Prevencion1",
+      "published": "2026-11-20",
+      "section": "Prevenciones",
+      "organism": null,
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…a sección. 5. Iniciativa con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley de los Derechos de las Personas Adultas Mayores. Presentada por el diputado Yerico Abramo Masso, PRI. Comisión de Atención a Grupos Vulnerables. Expediente 9865. Séptima sección. 6. Inicia…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7171",
+        "ancla": "Prevencion1"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261123.html#Convocatoria23",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261123.html#Convocatoria23",
+      "title": "De la Comisión de Atención a Grupos Vulnerables, a la decimonovena reunión ordinaria, que tendrá lugar el miércoles 25 de noviembre, a las 10:00 horas",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261123.html#Convocatoria23",
+      "published": "2026-11-23",
+      "section": "Convocatorias",
+      "organism": null,
+      "score": 4,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 2,
+          "snippets": [
+            "…de decreto por el que se reforman las fracciones XXI y XXII y se adiciona la fracción XXIII al artículo 10 de la Ley de los Derechos de las Personas Adultas Mayores, en materia de inclusión digital. 6. Lectura, discusión y, en su caso, aprobación del dictamen, en sentido positivo con modificaciones, a la…",
+            "…men, en sentido positivo con modificaciones, a la iniciativa que reforma y adiciona diversas disposiciones de la Ley de los Derechos de las Personas Adultas Mayores, en materia de descuentos y precios preferenciales. 7. Conocimiento de los asuntos turnados a la Comisión de Atención a Grupos Vulnerables. 8…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7172",
+        "ancla": "Convocatoria23"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5804612",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5804612",
+      "title": "Convenio de Coordinación Específico para el ejercicio de subsidios del Programa Territorial para el Bienestar 2026, de la Vertiente Infraestructura y Equipamiento, que celebran la Secretaría de Desarrollo Agrario, Territorial y Urbano y el Estado de Sonora.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5804612&fecha=23/11/2026",
+      "published": "2026-11-23",
+      "section": "Edición matutina",
+      "organism": null,
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…cionar acceso universal a zonas verdes y espacios públicos seguros, inclusivos y accesibles, en particular para las mujeres y la niñez, las personas mayores de edad y las personas con discapacidad; de apoyar los vínculos económicos, sociales y ambientales positivos entre las zonas urbanas, periur…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261124.html#Convocatoria22",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261124.html#Convocatoria22",
+      "title": "De la Comisión de Atención a Grupos Vulnerables, a la decimonovena reunión ordinaria, que tendrá lugar el miércoles 25 de noviembre, a las 10:00 horas",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261124.html#Convocatoria22",
+      "published": "2026-11-24",
+      "section": "Convocatorias",
+      "organism": null,
+      "score": 4,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 2,
+          "snippets": [
+            "…de decreto por el que se reforman las fracciones XXI y XXII y se adiciona la fracción XXIII al artículo 10 de la Ley de los Derechos de las Personas Adultas Mayores, en materia de inclusión digital. 6. Lectura, discusión y, en su caso, aprobación del dictamen, en sentido positivo con modificaciones, a la…",
+            "…men, en sentido positivo con modificaciones, a la iniciativa que reforma y adiciona diversas disposiciones de la Ley de los Derechos de las Personas Adultas Mayores, en materia de descuentos y precios preferenciales. 7. Conocimiento de los asuntos turnados a la Comisión de Atención a Grupos Vulnerables. 8…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7173",
+        "ancla": "Convocatoria22"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5804784",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5804784",
+      "title": "Convenio de Colaboración Administrativa para la apertura y operación de una Oficina Municipal de Enlace, que celebran la Secretaría de Relaciones Exteriores y el Municipio de Río Grande, Estado de Zacatecas.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5804784&fecha=24/11/2026",
+      "published": "2026-11-24",
+      "section": "Edición matutina",
+      "organism": "PODER EJECUTIVO",
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…nicas contando con una sala de espera y sanitarios, e VII. Instalaciones adecuadas para el acceso y atención de personas con discapacidad y personas adultas mayores. CUARTA.- DEL ACONDICIONAMIENTO DEL INMUEBLE.- \" LAS PARTES \" acuerdan que el mantenimiento del inmueble, adecuaciones, mobiliario y señaliz…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261125.html#Convocatoria11",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261125.html#Convocatoria11",
+      "title": "De la Comisión de Atención a Grupos Vulnerables, a la decimonovena reunión ordinaria, que tendrá lugar el miércoles 25 de noviembre, a las 10:00 horas",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261125.html#Convocatoria11",
+      "published": "2026-11-25",
+      "section": "Convocatorias",
+      "organism": null,
+      "score": 4,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 2,
+          "snippets": [
+            "…de decreto por el que se reforman las fracciones XXI y XXII y se adiciona la fracción XXIII al artículo 10 de la Ley de los Derechos de las Personas Adultas Mayores, en materia de inclusión digital. 6. Lectura, discusión y, en su caso, aprobación del dictamen, en sentido positivo con modificaciones, a la…",
+            "…men, en sentido positivo con modificaciones, a la iniciativa que reforma y adiciona diversas disposiciones de la Ley de los Derechos de las Personas Adultas Mayores, en materia de descuentos y precios preferenciales. 7. Conocimiento de los asuntos turnados a la Comisión de Atención a Grupos Vulnerables. 8…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7174",
+        "ancla": "Convocatoria11"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261125.html#Convocatoria20",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261125.html#Convocatoria20",
+      "title": "De la Comisión de Seguridad Social, a la vigésima primera reunión ordinaria, que tendrá lugar el jueves 26 de noviembre, a las 10:00 horas",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261125.html#Convocatoria20",
+      "published": "2026-11-25",
+      "section": "Convocatorias",
+      "organism": null,
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "vejez",
+          "term_label": "Vejez",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…istemas de Ahorro para el Retiro, en materia de transferencia automática de recursos de la subcuenta de retiro, cesantía en edad avanzada y vejez al Fondo de Pensiones para el Bienestar. 8. Asuntos generales. 9. Clausura de la reunión. Atentamente Diputado Arturo Olivares Cerda Preside…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7174",
+        "ancla": "Convocatoria20"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:PDF/66/2026/nov/20261126-IV.pdf",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "PDF/66/2026/nov/20261126-IV.pdf",
+      "title": "Anexo IV — Iniciativa que reforma diversos ordenamientos en materia de gastos médicos mayores, transparencia, portabilidad, protección a adultos mayores y regulación hospitalaria, suscrita por los coordinadores y la coordinadora de los Grupos Parlamentarios",
+      "url": "https://gaceta.diputados.gob.mx/PDF/66/2026/nov/20261126-IV.pdf",
+      "published": "2026-11-26",
+      "section": "Anexos",
+      "organism": null,
+      "score": 10,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": true,
+          "in_body": true,
+          "count": 2,
+          "snippets": [
+            "Iniciativa que reforma diversos ordenamientos en materia de gastos médicos mayores, transparencia, portabilidad, protección a adultos mayores y regulación hospitalaria, suscrita por los coordinadores y la coordinadora de los Grupos Parlamentarios"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7175",
+        "tipo": "anexo"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261126.html#Prevencion1",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261126.html#Prevencion1",
+      "title": "De la Mesa Directiva",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261126.html#Prevencion1",
+      "published": "2026-11-26",
+      "section": "Prevenciones",
+      "organism": null,
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…a sección. 8. Iniciativa con proyecto de decreto por el que se reforman y adicionan diversas disposiciones de la Ley de los Derechos de las Personas Adultas Mayores. Presentada por el diputado David Alejandro Cortés Mendoza y diputados integrantes del Grupo Parlamentario del PAN. Comisión de Atención a G…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7175",
+        "ancla": "Prevencion1"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261126.html#Convocatoria2",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261126.html#Convocatoria2",
+      "title": "De la Comisión de Seguridad Social, a la vigésima primera reunión ordinaria, que tendrá lugar el jueves 26 de noviembre, a las 10:00 horas",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261126.html#Convocatoria2",
+      "published": "2026-11-26",
+      "section": "Convocatorias",
+      "organism": null,
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "vejez",
+          "term_label": "Vejez",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…istemas de Ahorro para el Retiro, en materia de transferencia automática de recursos de la subcuenta de retiro, cesantía en edad avanzada y vejez al Fondo de Pensiones para el Bienestar. 8. Asuntos generales. 9. Clausura de la reunión. Atentamente Diputado Arturo Olivares Cerda Preside…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7175",
+        "ancla": "Convocatoria2"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "dof:5805870",
+      "source": "dof",
+      "source_label": "Diario Oficial de la Federación",
+      "doc_id": "5805870",
+      "title": "Circular C/004/2026 por la que se instruye a todas las personas servidoras públicas adscritas a la Institución para conocer y aplicar los cinco principios de actuación para la atención con perspectiva de género, en el ámbito de sus respectivas competencias.",
+      "url": "https://dof.gob.mx/nota_detalle.php?codigo=5805870&fecha=30/11/2026",
+      "published": "2026-11-30",
+      "section": "Edición matutina",
+      "organism": "ORGANISMOS AUTONOMOS",
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…juez de la causa, y a solicitar desde el momento de su detención, asistencia social para los menores de edad o personas con discapacidad o personas adultas mayores cuyo cuidado personal tenga a su cargo. Que el artículo 131 fracciones I, XXIII y XXIII Bis del Código Nacional de Procedimientos Penales es…"
+          ]
+        }
+      ],
+      "extra": {
+        "via": "html"
+      },
+      "nuevo": true
+    },
+    {
+      "uid": "gaceta:Gaceta/66/2026/nov/20261130.html#Comunicacion1",
+      "source": "gaceta",
+      "source_label": "Gaceta Parlamentaria (Cámara de Diputados)",
+      "doc_id": "Gaceta/66/2026/nov/20261130.html#Comunicacion1",
+      "title": "De la Mesa Directiva, con la cual informa que las siguientes iniciativas, que no fueron dictaminadas dentro del plazo reglamentario, se tienen por desechadas, conforme a lo dispuesto en el artículo 89, numeral 2, fracción III, del Reglamento de la Cámara de Diputados",
+      "url": "https://gaceta.diputados.gob.mx/Gaceta/66/2026/nov/20261130.html#Comunicacion1",
+      "published": "2026-11-30",
+      "section": "Comunicaciones",
+      "organism": null,
+      "score": 2,
+      "matches": [
+        {
+          "term_id": "personas_mayores",
+          "term_label": "Personas mayores",
+          "in_title": false,
+          "in_body": true,
+          "count": 1,
+          "snippets": [
+            "…orman diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos (en materia de educación de las personas adultas y personas adultas mayores). Presentada por la diputada Graciela Domínguez Nava, Morena. Comisión de Puntos Constitucionales. Segunda sección. Expediente 5680. LD 4382…"
+          ]
+        }
+      ],
+      "extra": {
+        "gaceta": "7177",
+        "ancla": "Comunicacion1"
+      },
+      "nuevo": true
+    }
+  ],
+  "errores": [],
+  "http": {
+    "requests": 423,
+    "cache_hits": 0,
+    "errors": 0
+  }
+}
